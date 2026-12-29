@@ -8,7 +8,7 @@
     border-radius: 4px;
     cursor: pointer;
     transition:background-color 1s,
-    color 1s ,opacity 1s ;
+      color 1s ,opacity 1s ;
     vertical-align: middle;
 
   }
@@ -38,7 +38,7 @@
   .join_button:hover{
     background-color: yellow;
     opacity: 0.5 ;
-   
+  
   }
   .tweet_button{
     background-color: rgb(0, 192, 245);
@@ -57,12 +57,3 @@
     box-shadow: 10px 10px 10px rgba(0,0,0,0.15);
   }
 </style>
-<button class="subscribe_button">
-  SUBSCRIBE
-</button>
-<button class="join_button">
-  JOIN
-</button>
-<button class="tweet_button">
-  Tweet
-</button>
